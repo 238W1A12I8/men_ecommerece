@@ -1,0 +1,18 @@
+[
+  {
+    "id": "f449e6ac-705e-47d3-bcf1-84e577447bda",
+    "username": "testuser",
+    "email": "test20260416094038@example.com",
+    "phoneNumber": "1234567890",
+    "passwordHash": "$2a$10$VxiDGE96T3HPVR2NLAIFm.C8dogREloQaCo7sHLYsW3XLHvY.TPJq",
+    "createdAt": "2026-04-16T04:10:39.276Z"
+  },
+  {
+    "id": "b7743582-91cc-43a7-9103-e8a5e08d5310",
+    "username": "meuser",
+    "email": "me20260416095344@example.com",
+    "phoneNumber": "1234567890",
+    "passwordHash": "$2a$10$TTdsG9I0PfarzZIE3FTvIef.IaFBF4tCNlLgSiezFCDzdoZDRvI5C",
+    "createdAt": "2026-04-16T04:23:44.262Z"
+  }
+]
